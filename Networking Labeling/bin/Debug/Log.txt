@@ -1,0 +1,168 @@
+08/13/2025 12:11:39,Serial successfully added to work order DWO-0001
+08/13/2025 12:11:43,Serial successfully added to work order DWO-0001
+08/13/2025 12:11:44,Serial successfully added to work order DWO-0001
+08/13/2025 12:11:45,Serial successfully added to work order DWO-0001
+08/13/2025 12:11:46,Serial successfully added to work order DWO-0001
+08/13/2025 12:11:47,Serial successfully added to work order DWO-0001
+08/13/2025 12:11:48,Serial successfully added to work order DWO-0001
+08/13/2025 12:11:49,Serial successfully added to work order DWO-0001
+08/13/2025 12:11:50,Serial successfully added to work order DWO-0001
+08/13/2025 12:11:51,Serial successfully added to work order DWO-0001
+08/13/2025 12:11:52,Serial successfully added to work order DWO-0001
+08/13/2025 12:11:53,Serial successfully added to work order DWO-0001
+08/13/2025 12:11:54,Serial successfully added to work order DWO-0001
+08/13/2025 12:11:55,Serial successfully added to work order DWO-0001
+08/13/2025 12:11:56,Serial successfully added to work order DWO-0001
+08/13/2025 12:11:57,Serial successfully added to work order DWO-0001
+08/13/2025 12:11:58,Serial successfully added to work order DWO-0001
+08/13/2025 12:12:00,Serial successfully added to work order DWO-0001
+08/13/2025 12:24:53,Serial successfully added to work order DWO-0001
+08/13/2025 12:29:42,Serial successfully added to work order DWO-0001
+08/13/2025 12:52:00,Serial successfully added to work order DWO-0001
+08/13/2025 12:57:11,Serial successfully added to work order DWO-0001
+08/13/2025 13:00:05,Serial successfully added to work order DWO-0001
+08/13/2025 13:00:35,Serial validado:25081200041
+08/13/2025 13:00:35,ADVANCE successfully processed for 25081200041 on DWO-0001:10:A001
+08/21/2025 12:18:21,Serial successfully added to work order DWO-0001
+08/21/2025 12:18:26,Serial successfully added to work order DWO-0001
+08/21/2025 12:18:27,Serial successfully added to work order DWO-0001
+08/21/2025 12:18:30,Serial successfully added to work order DWO-0001
+08/21/2025 12:18:31,Serial successfully added to work order DWO-0001
+08/21/2025 12:27:46,Serial successfully added to work order DWO-0001
+08/21/2025 12:27:47,Serial successfully added to work order DWO-0001
+08/21/2025 12:27:48,Serial successfully added to work order DWO-0001
+08/21/2025 12:27:49,Serial successfully added to work order DWO-0001
+08/21/2025 12:27:50,Serial successfully added to work order DWO-0001
+08/21/2025 12:29:28,Serial successfully added to work order DWO-0001
+08/21/2025 12:29:29,Serial successfully added to work order DWO-0001
+08/21/2025 12:29:30,Serial successfully added to work order DWO-0001
+08/21/2025 12:29:31,Serial successfully added to work order DWO-0001
+08/21/2025 12:29:32,Serial successfully added to work order DWO-0001
+08/21/2025 12:30:52,Serial successfully added to work order DWO-0001
+08/21/2025 12:30:53,Serial successfully added to work order DWO-0001
+08/21/2025 12:30:54,Serial successfully added to work order DWO-0001
+08/21/2025 12:30:55,Serial successfully added to work order DWO-0001
+08/21/2025 12:30:56,Serial successfully added to work order DWO-0001
+08/21/2025 14:21:22,Serial successfully added to work order DWO-0001
+08/26/2025 11:34:22,Serial successfully added to work order DWO-0003
+08/26/2025 11:36:43,Serial successfully added to work order DWO-0003
+08/26/2025 11:37:25,Serial successfully added to work order DWO-0003
+08/26/2025 11:53:43,Serial successfully added to work order DWO-0003
+08/26/2025 11:57:19,Serial successfully added to work order DWO-0003
+08/27/2025 10:34:56,Serial successfully added to work order DWO-0003
+08/27/2025 10:36:43,Serial successfully added to work order DWO-0003
+08/27/2025 10:36:45,Serial successfully added to work order DWO-0003
+08/27/2025 10:36:46,Serial successfully added to work order DWO-0003
+08/27/2025 10:36:47,Serial successfully added to work order DWO-0003
+08/27/2025 10:36:48,Serial successfully added to work order DWO-0003
+08/27/2025 10:56:03,Serial successfully added to work order DWO-0003
+08/27/2025 11:17:19,Serial successfully added to work order DWO-0003
+09/08/2025 10:33:44,Serial successfully added to work order DWO-0003
+09/08/2025 10:36:53,Serial successfully added to work order DWO-0003
+09/08/2025 11:18:42,Serial successfully added to work order DWO-0003
+09/08/2025 11:32:10,Serial successfully added to work order DWO-0003
+09/24/2025 07:02:53,Serial successfully added to work order DWO-0003
+09/24/2025 07:04:02,Serial validado:F4215416003426750001
+09/24/2025 07:04:02,ADVANCE successfully processed for F4215416003426750001 on DWO-0003:10:A001
+09/24/2025 07:04:58,Serial successfully added to work order DWO-0003
+09/24/2025 07:05:15,Serial validado:F4215416003426750002
+09/24/2025 07:05:15,ADVANCE successfully processed for F4215416003426750002 on DWO-0003:10:A001
+09/24/2025 07:10:54,Serial successfully added to work order DWO-0004
+09/24/2025 07:12:04,Serial successfully added to work order DWO-0003
+09/24/2025 07:12:24,Serial validado:F4215416003426750004
+09/24/2025 07:12:24,ADVANCE successfully processed for F4215416003426750004 on DWO-0003:10:A001
+09/24/2025 07:15:13,Serial successfully added to work order DWO-0003
+09/24/2025 07:15:24,Serial validado:F4215416003426750005
+09/24/2025 07:15:24,ADVANCE successfully processed for F4215416003426750005 on DWO-0003:10:A001
+09/24/2025 07:19:38,Serial successfully added to work order DWO-0003
+09/24/2025 07:19:46,Serial validado:F4215416003426750006
+09/24/2025 07:19:46,ADVANCE successfully processed for F4215416003426750006 on DWO-0003:10:A001
+09/24/2025 07:21:42,Serial successfully added to work order DWO-0003
+09/24/2025 07:21:53,Serial validado:F4215416003426750007
+09/24/2025 07:21:53,ADVANCE successfully processed for F4215416003426750007 on DWO-0003:10:A001
+09/24/2025 07:22:15,Serial successfully added to work order DWO-0003
+09/24/2025 07:22:26,Serial validado:F4215416003426750008
+09/24/2025 07:22:26,ADVANCE successfully processed for F4215416003426750008 on DWO-0003:10:A001
+09/24/2025 07:22:33,Serial successfully added to work order DWO-0003
+09/24/2025 07:22:42,Serial validado:F4215416003426750009
+09/24/2025 07:22:42,ADVANCE successfully processed for F4215416003426750009 on DWO-0003:10:A001
+09/24/2025 07:22:48,Serial successfully added to work order DWO-0003
+09/24/2025 07:22:57,Serial validado:F4215416003426750010
+09/24/2025 07:22:57,ADVANCE successfully processed for F4215416003426750010 on DWO-0003:10:A001
+09/24/2025 07:23:03,Serial successfully added to work order DWO-0003
+09/24/2025 07:23:10,Serial validado:F4215416003426750011
+09/24/2025 07:23:10,ADVANCE successfully processed for F4215416003426750011 on DWO-0003:10:A001
+09/24/2025 07:26:36,Serial successfully added to work order DWO-0003
+09/24/2025 07:33:09,Serial validado:F4215416003426750012
+09/24/2025 07:33:09,ADVANCE successfully processed for F4215416003426750012 on DWO-0003:10:A001
+09/24/2025 07:33:17,Serial successfully added to work order DWO-0003
+09/24/2025 07:33:26,Serial validado:F4215416003426750013
+09/24/2025 07:33:26,ADVANCE successfully processed for F4215416003426750013 on DWO-0003:10:A001
+09/24/2025 07:33:34,Serial successfully added to work order DWO-0003
+09/24/2025 07:33:51,Serial validado:F4215416003426750014
+09/24/2025 07:33:51,ADVANCE successfully processed for F4215416003426750014 on DWO-0003:10:A001
+09/24/2025 07:34:00,Serial successfully added to work order DWO-0003
+09/24/2025 07:34:13,Serial validado:F4215416003426750015
+09/24/2025 07:34:13,ADVANCE successfully processed for F4215416003426750015 on DWO-0003:10:A001
+09/24/2025 08:54:33,Serial successfully added to work order DWO-0003
+09/24/2025 08:55:05,Serial validado:F4215416003426750016
+09/24/2025 08:55:05,ADVANCE successfully processed for F4215416003426750016 on DWO-0003:10:A001
+09/24/2025 08:55:12,Serial successfully added to work order DWO-0003
+09/24/2025 08:55:19,Serial validado:F4215416003426750017
+09/24/2025 08:55:19,ADVANCE successfully processed for F4215416003426750017 on DWO-0003:10:A001
+09/24/2025 08:55:44,Serial successfully added to work order DWO-0003
+09/24/2025 08:55:56,Serial validado:F4215416003426750018
+09/24/2025 08:55:56,ADVANCE successfully processed for F4215416003426750018 on DWO-0003:10:A001
+09/24/2025 11:11:56,Serial successfully added to work order DWO-0003
+09/24/2025 11:12:49,Serial validado:F4215416003426750019
+09/24/2025 11:12:49,ADVANCE successfully processed for F4215416003426750019 on DWO-0003:10:A001
+09/24/2025 11:14:00,Serial successfully added to work order DWO-0003
+09/24/2025 11:14:15,Serial validado:F4215416003426750020
+09/24/2025 11:14:15,ADVANCE successfully processed for F4215416003426750020 on DWO-0003:10:A001
+09/24/2025 11:14:26,Serial successfully added to work order DWO-0003
+09/24/2025 11:14:35,Serial validado:F4215416003426750021
+09/24/2025 11:14:35,ADVANCE successfully processed for F4215416003426750021 on DWO-0003:10:A001
+10/03/2025 10:45:54,Serial successfully added to work order DWO-0003
+10/03/2025 10:47:18,Serial validado:F4215416003427650001
+10/03/2025 10:47:18,ADVANCE successfully processed for F4215416003427650001 on DWO-0003:10:A001
+10/03/2025 10:48:55,Serial successfully added to work order DWO-0003
+10/03/2025 10:49:04,Serial validado:F4215416003427650002
+10/03/2025 10:49:04,ADVANCE successfully processed for F4215416003427650002 on DWO-0003:10:A001
+10/03/2025 10:51:14,Serial successfully added to work order DWO-0003
+10/03/2025 10:51:20,Serial validado:F4215416003427650003
+10/03/2025 10:51:20,ADVANCE successfully processed for F4215416003427650003 on DWO-0003:10:A001
+10/03/2025 10:51:44,Serial successfully added to work order DWO-0003
+10/03/2025 10:51:50,Serial validado:F4215416003427650004
+10/03/2025 10:51:50,ADVANCE successfully processed for F4215416003427650004 on DWO-0003:10:A001
+10/03/2025 10:54:05,Serial successfully added to work order DWO-0003
+10/03/2025 10:54:14,Serial validado:F4215416003427650005
+10/03/2025 10:54:14,ADVANCE successfully processed for F4215416003427650005 on DWO-0003:10:A001
+10/03/2025 10:54:26,Serial successfully added to work order DWO-0003
+10/03/2025 10:55:28,Serial successfully added to work order DWO-0003
+10/03/2025 10:55:41,Serial validado:F4215416003427650007
+10/03/2025 10:55:41,ADVANCE successfully processed for F4215416003427650007 on DWO-0003:10:A001
+10/03/2025 10:56:27,Serial successfully added to work order DWO-0003
+10/03/2025 10:56:36,Serial validado:F4215416003427650008
+10/03/2025 10:56:36,ADVANCE successfully processed for F4215416003427650008 on DWO-0003:10:A001
+10/03/2025 10:58:53,Serial successfully added to work order DWO-0003
+10/03/2025 10:58:59,Serial validado:F4215416003427650009
+10/03/2025 10:58:59,ADVANCE successfully processed for F4215416003427650009 on DWO-0003:10:A001
+10/03/2025 10:59:48,Serial successfully added to work order DWO-0003
+10/03/2025 10:59:54,Serial validado:F4215416003427650010
+10/03/2025 10:59:54,ADVANCE successfully processed for F4215416003427650010 on DWO-0003:10:A001
+10/03/2025 11:00:47,Serial successfully added to work order DWO-0003
+10/03/2025 11:01:02,Serial validado:F4215416003427650011
+10/03/2025 11:01:02,ADVANCE successfully processed for F4215416003427650011 on DWO-0003:10:A001
+10/03/2025 11:02:04,Serial successfully added to work order DWO-0003
+10/03/2025 11:02:36,Serial validado:F4215416003427650012
+10/03/2025 11:02:36,ADVANCE successfully processed for F4215416003427650012 on DWO-0003:10:A001
+10/03/2025 11:02:44,Serial successfully added to work order DWO-0003
+10/03/2025 11:06:08,Serial successfully added to work order DWO-0003
+10/03/2025 11:06:41,Serial validado:F4215416003427650014
+10/03/2025 11:06:41,ADVANCE successfully processed for F4215416003427650014 on DWO-0003:10:A001
+10/03/2025 11:06:49,Serial successfully added to work order DWO-0003
+10/03/2025 11:07:00,Serial validado:F4215416003427650015
+10/03/2025 11:07:00,ADVANCE successfully processed for F4215416003427650015 on DWO-0003:10:A001
+10/03/2025 11:07:08,Serial successfully added to work order DWO-0003
+10/03/2025 11:07:12,Serial validado:F4215416003427650016
+10/03/2025 11:07:12,ADVANCE successfully processed for F4215416003427650016 on DWO-0003:10:A001
