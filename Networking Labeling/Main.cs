@@ -70,7 +70,7 @@ namespace Networking_Labeling
                 //Conexión a la Base de Datos
                 DBConnection dB = new DBConnection();
                 DataTable dataResult = new DataTable();
-                dB.dataBase = "datasource=mlxgumvlnwrc01.molex.com;port=3306;username=Jhernandez;password=Jhernandez123#;database=runcard_networking;";
+                dB.dataBase = "datasource=mlxgumvlnwrc01.molex.com;port=3306;username=Jhernandez;password=Jhernandez123%;database=runcard_networking;";
                 dB.query = "SELECT partnum FROM runcard_networking.prod_master_config as pm inner join runcard_networking.prod_step_config as ps on pm.prr_config_id=ps.prr_config_id and ps.prr_config_rev=pm.prr_config_rev where status = 'Active' and opcode = '"+opcode+"' and part_class in ('"+partClass+"');";
                 var dBResult = dB.selectQuery(out msgDB, out errorDB);
 
