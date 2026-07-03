@@ -1,32 +1,29 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\juanh25\\source\\repos\\Runcard\\Networking Labeling\\",
+  "WorkspaceRootPath": "C:\\Users\\juanh25\\OneDrive - kochind.com\\Documents\\GitMolexRepos\\networkin_labeling\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6F8E546A-3516-438D-BAD1-5319956960F0}|Networking Labeling\\Networking Labeling.csproj|C:\\Users\\juanh25\\source\\repos\\Runcard\\Networking Labeling\\networking labeling\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6F8E546A-3516-438D-BAD1-5319956960F0}|Networking Labeling\\Networking Labeling.csproj|c:\\users\\juanh25\\onedrive - kochind.com\\documents\\gitmolexrepos\\networkin_labeling\\networking labeling\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6F8E546A-3516-438D-BAD1-5319956960F0}|Networking Labeling\\Networking Labeling.csproj|solutionrelative:networking labeling\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Networking Labeling||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6F8E546A-3516-438D-BAD1-5319956960F0}|Networking Labeling\\Networking Labeling.csproj|c:\\users\\juanh25\\source\\repos\\runcard\\networking labeling\\networking labeling\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6F8E546A-3516-438D-BAD1-5319956960F0}|Networking Labeling\\Networking Labeling.csproj|C:\\Users\\juanh25\\OneDrive - kochind.com\\Documents\\GitMolexRepos\\networkin_labeling\\networking labeling\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6F8E546A-3516-438D-BAD1-5319956960F0}|Networking Labeling\\Networking Labeling.csproj|solutionrelative:networking labeling\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6F8E546A-3516-438D-BAD1-5319956960F0}|Networking Labeling\\Networking Labeling.csproj|C:\\Users\\juanh25\\source\\repos\\Runcard\\Networking Labeling\\networking labeling\\config.ini||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "AbsoluteMoniker": "D:0:0:{6F8E546A-3516-438D-BAD1-5319956960F0}|Networking Labeling\\Networking Labeling.csproj|C:\\Users\\juanh25\\OneDrive - kochind.com\\Documents\\GitMolexRepos\\networkin_labeling\\networking labeling\\config.ini||{3B902123-F8A7-4915-9F01-361F908088D0}",
       "RelativeMoniker": "D:0:0:{6F8E546A-3516-438D-BAD1-5319956960F0}|Networking Labeling\\Networking Labeling.csproj|solutionrelative:networking labeling\\config.ini||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6F8E546A-3516-438D-BAD1-5319956960F0}|Networking Labeling\\Networking Labeling.csproj|c:\\users\\juanh25\\source\\repos\\runcard\\networking labeling\\networking labeling\\labelprint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6F8E546A-3516-438D-BAD1-5319956960F0}|Networking Labeling\\Networking Labeling.csproj|C:\\Users\\juanh25\\OneDrive - kochind.com\\Documents\\GitMolexRepos\\networkin_labeling\\networking labeling\\labelprint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6F8E546A-3516-438D-BAD1-5319956960F0}|Networking Labeling\\Networking Labeling.csproj|solutionrelative:networking labeling\\labelprint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6F8E546A-3516-438D-BAD1-5319956960F0}|Networking Labeling\\Networking Labeling.csproj|C:\\Users\\juanh25\\source\\repos\\Runcard\\Networking Labeling\\networking labeling\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{6F8E546A-3516-438D-BAD1-5319956960F0}|Networking Labeling\\Networking Labeling.csproj|C:\\Users\\juanh25\\OneDrive - kochind.com\\Documents\\GitMolexRepos\\networkin_labeling\\networking labeling\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{6F8E546A-3516-438D-BAD1-5319956960F0}|Networking Labeling\\Networking Labeling.csproj|solutionrelative:networking labeling\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6F8E546A-3516-438D-BAD1-5319956960F0}|Networking Labeling\\Networking Labeling.csproj|c:\\users\\juanh25\\source\\repos\\runcard\\networking labeling\\networking labeling\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|cc4014f5-b18d-439c-9352-f99d984cca85"
     }
   ],
   "DocumentGroupContainers": [
@@ -36,8 +33,12 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 10,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
@@ -51,63 +52,67 @@
               "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "DBConnection.cs",
-              "DocumentMoniker": "C:\\Users\\juanh25\\source\\repos\\Runcard\\Networking Labeling\\Networking Labeling\\DBConnection.cs",
+              "DocumentMoniker": "C:\\Users\\juanh25\\OneDrive - kochind.com\\Documents\\GitMolexRepos\\networkin_labeling\\Networking Labeling\\DBConnection.cs",
               "RelativeDocumentMoniker": "Networking Labeling\\DBConnection.cs",
-              "ToolTip": "C:\\Users\\juanh25\\source\\repos\\Runcard\\Networking Labeling\\Networking Labeling\\DBConnection.cs",
+              "ToolTip": "C:\\Users\\juanh25\\OneDrive - kochind.com\\Documents\\GitMolexRepos\\networkin_labeling\\Networking Labeling\\DBConnection.cs",
               "RelativeToolTip": "Networking Labeling\\DBConnection.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-14T22:06:38.908Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-14T22:06:38.908Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Networking Labeling",
-              "DocumentMoniker": "C:\\Users\\juanh25\\source\\repos\\Runcard\\Networking Labeling\\Networking Labeling\\Networking Labeling.csproj",
+              "DocumentMoniker": "C:\\Users\\juanh25\\OneDrive - kochind.com\\Documents\\GitMolexRepos\\networkin_labeling\\Networking Labeling\\Networking Labeling.csproj",
               "RelativeDocumentMoniker": "Networking Labeling\\Networking Labeling.csproj",
               "ToolTip": "C:\\Users\\juanh25\\source\\repos\\Runcard\\Networking Labeling\\Networking Labeling\\Networking Labeling.csproj*",
-              "RelativeToolTip": "Networking Labeling\\Networking Labeling.csproj*",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\Runcard\\Networking Labeling\\Networking Labeling\\Networking Labeling.csproj*",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-08-26T18:38:36.669Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-26T18:38:36.669Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "LabelPrint.cs",
-              "DocumentMoniker": "C:\\Users\\juanh25\\source\\repos\\Runcard\\Networking Labeling\\Networking Labeling\\LabelPrint.cs",
+              "DocumentMoniker": "C:\\Users\\juanh25\\OneDrive - kochind.com\\Documents\\GitMolexRepos\\networkin_labeling\\Networking Labeling\\LabelPrint.cs",
               "RelativeDocumentMoniker": "Networking Labeling\\LabelPrint.cs",
-              "ToolTip": "C:\\Users\\juanh25\\source\\repos\\Runcard\\Networking Labeling\\Networking Labeling\\LabelPrint.cs",
+              "ToolTip": "C:\\Users\\juanh25\\OneDrive - kochind.com\\Documents\\GitMolexRepos\\networkin_labeling\\Networking Labeling\\LabelPrint.cs",
               "RelativeToolTip": "Networking Labeling\\LabelPrint.cs",
               "ViewState": "AgIAAAwAAAAAAAAAAAAAABAAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-13T19:58:08.486Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-13T19:58:08.486Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "config.ini",
-              "DocumentMoniker": "C:\\Users\\juanh25\\source\\repos\\Runcard\\Networking Labeling\\Networking Labeling\\config.ini",
+              "DocumentMoniker": "C:\\Users\\juanh25\\OneDrive - kochind.com\\Documents\\GitMolexRepos\\networkin_labeling\\Networking Labeling\\config.ini",
               "RelativeDocumentMoniker": "Networking Labeling\\config.ini",
-              "ToolTip": "C:\\Users\\juanh25\\source\\repos\\Runcard\\Networking Labeling\\Networking Labeling\\config.ini",
+              "ToolTip": "C:\\Users\\juanh25\\OneDrive - kochind.com\\Documents\\GitMolexRepos\\networkin_labeling\\Networking Labeling\\config.ini",
               "RelativeToolTip": "Networking Labeling\\config.ini",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002768|",
-              "WhenOpened": "2025-08-13T18:40:14.152Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-13T18:40:14.152Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Main.cs",
-              "DocumentMoniker": "C:\\Users\\juanh25\\source\\repos\\Runcard\\Networking Labeling\\Networking Labeling\\Main.cs",
+              "DocumentMoniker": "C:\\Users\\juanh25\\OneDrive - kochind.com\\Documents\\GitMolexRepos\\networkin_labeling\\Networking Labeling\\Main.cs",
               "RelativeDocumentMoniker": "Networking Labeling\\Main.cs",
-              "ToolTip": "C:\\Users\\juanh25\\source\\repos\\Runcard\\Networking Labeling\\Networking Labeling\\Main.cs",
+              "ToolTip": "C:\\Users\\juanh25\\OneDrive - kochind.com\\Documents\\GitMolexRepos\\networkin_labeling\\Networking Labeling\\Main.cs",
               "RelativeToolTip": "Networking Labeling\\Main.cs",
               "ViewState": "AgIAADYAAAAAAAAAAAAywEgAAAB4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -118,13 +123,12 @@
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "Main.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\juanh25\\source\\repos\\Runcard\\Networking Labeling\\Networking Labeling\\Main.cs",
+              "DocumentMoniker": "C:\\Users\\juanh25\\OneDrive - kochind.com\\Documents\\GitMolexRepos\\networkin_labeling\\Networking Labeling\\Main.cs",
               "RelativeDocumentMoniker": "Networking Labeling\\Main.cs",
               "ToolTip": "C:\\Users\\juanh25\\source\\repos\\Runcard\\Networking Labeling\\Networking Labeling\\Main.cs [Dise\u00F1o]",
-              "RelativeToolTip": "Networking Labeling\\Main.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\Runcard\\Networking Labeling\\Networking Labeling\\Main.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-13T18:39:33.68Z",
-              "EditorCaption": " [Dise\u00F1o]"
+              "WhenOpened": "2025-08-13T18:39:33.68Z"
             }
           ]
         }

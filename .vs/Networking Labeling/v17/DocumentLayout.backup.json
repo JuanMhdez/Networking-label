@@ -3,11 +3,11 @@
   "WorkspaceRootPath": "C:\\Users\\juanh25\\source\\repos\\Runcard\\Networking Labeling\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Networking Labeling||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{6F8E546A-3516-438D-BAD1-5319956960F0}|Networking Labeling\\Networking Labeling.csproj|C:\\Users\\juanh25\\source\\repos\\Runcard\\Networking Labeling\\networking labeling\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6F8E546A-3516-438D-BAD1-5319956960F0}|Networking Labeling\\Networking Labeling.csproj|solutionrelative:networking labeling\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Networking Labeling||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6F8E546A-3516-438D-BAD1-5319956960F0}|Networking Labeling\\Networking Labeling.csproj|c:\\users\\juanh25\\source\\repos\\runcard\\networking labeling\\networking labeling\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -36,7 +36,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -65,12 +65,12 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Networking Labeling",
               "DocumentMoniker": "C:\\Users\\juanh25\\source\\repos\\Runcard\\Networking Labeling\\Networking Labeling\\Networking Labeling.csproj",
               "RelativeDocumentMoniker": "Networking Labeling\\Networking Labeling.csproj",
-              "ToolTip": "C:\\Users\\juanh25\\source\\repos\\Runcard\\Networking Labeling\\Networking Labeling\\Networking Labeling.csproj",
-              "RelativeToolTip": "Networking Labeling\\Networking Labeling.csproj",
+              "ToolTip": "C:\\Users\\juanh25\\source\\repos\\Runcard\\Networking Labeling\\Networking Labeling\\Networking Labeling.csproj*",
+              "RelativeToolTip": "Networking Labeling\\Networking Labeling.csproj*",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2025-08-26T18:38:36.669Z",
               "EditorCaption": ""
@@ -103,7 +103,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Main.cs",
               "DocumentMoniker": "C:\\Users\\juanh25\\source\\repos\\Runcard\\Networking Labeling\\Networking Labeling\\Main.cs",
               "RelativeDocumentMoniker": "Networking Labeling\\Main.cs",
